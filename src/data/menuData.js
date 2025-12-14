@@ -1,0 +1,67 @@
+// Using named export as requested
+export const menuItems = [
+  {
+    id: 1,
+    name: 'Sigma Espresso',
+    price: 3.50,
+    category: 'Coffee',
+    image: 'https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&q=80&w=800',
+    description: 'A powerful shot of our signature energetic blend.',
+  },
+  {
+    id: 2,
+    name: 'Nitro Cold Brew',
+    price: 4.75,
+    category: 'Coffee',
+    image: 'https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&q=80&w=800',
+    description: 'Velvety smooth cold brew infused with nitrogen for a creamy texture.',
+  },
+  {
+    id: 3,
+    name: 'Electric Matcha',
+    price: 5.25,
+    category: 'Tea',
+    image: 'https://images.unsplash.com/photo-1515825838458-f2a94b20105a?auto=format&fit=crop&q=80&w=800',
+    description: 'Premium matcha with a twist of lemon zest and honey.',
+  },
+  {
+    id: 4,
+    name: 'Caramel Drizzle Croissant',
+    price: 4.00,
+    category: 'Pastry',
+    image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=800',
+    description: 'Flaky buttery croissant topped with salted caramel glaze.',
+  },
+  {
+    id: 5,
+    name: 'Sigma Latte',
+    price: 4.50,
+    category: 'Coffee',
+    image: 'https://images.unsplash.com/photo-1561882468-485337f70f68?auto=format&fit=crop&q=80&w=800',
+    description: 'Steamed milk with our house espresso and a hint of vanilla.',
+  },
+  {
+    id: 6,
+    name: 'Berry Blast Muffin',
+    price: 3.75,
+    category: 'Pastry',
+    image: 'https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&q=80&w=800',
+    description: 'Packed with blueberries, raspberries, and energetic vibes.',
+  },
+  {
+    id: 7,
+    name: 'Earl Grey Supreme',
+    price: 3.25,
+    category: 'Tea',
+    image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&q=80&w=800',
+    description: 'Classic black tea with bergamot oil.',
+  },
+  {
+    id: 8,
+    name: 'Caprese Panini',
+    price: 8.50,
+    category: 'Food',
+    image: 'https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&q=80&w=800',
+    description: 'Fresh mozzarella, tomato, and basil pesto on ciabatta.',
+  }
+];
